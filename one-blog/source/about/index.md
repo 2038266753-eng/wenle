@@ -40,9 +40,9 @@ layout: about
 </a>
 </section>
 
-<section class="about-contact">
+<!-- <section class="about-contact">
 <span>KEEP IN TOUCH</span>
 <h2>欢迎交流前端、可视化与产品体验。</h2>
 <a href="https://github.com/wwwwwenlew" target="_blank" rel="noopener noreferrer">github.com/wwwwwenlew</a>
-</section>
+</section> -->
 </div>
